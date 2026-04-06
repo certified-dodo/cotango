@@ -1,0 +1,16 @@
+services:
+  tg-tmux-bot:
+    build: .
+    container_name: tg-tmux-bot
+    env_file:
+      - .env
+    volumes:
+      - tg_tmux_data:/var/lib/tg-tmux
+      - tg_workspace:/workspace
+      - tg_codex_home:/root/.codex
+    restart: unless-stopped
+
+volumes:
+  tg_tmux_data:
+  tg_workspace:
+  tg_codex_home:

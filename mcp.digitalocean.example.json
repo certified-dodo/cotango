@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "droplets": {
+      "url": "https://droplets.mcp.digitalocean.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_DIGITALOCEAN_API_TOKEN"
+      }
+    }
+  }
+}
